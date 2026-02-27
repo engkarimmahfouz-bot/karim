@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ramadan Quiz for Noha</title>
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      text-align: center;
+      background: url('ramadan-decor.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+    }
+    h1, h2 {
+      margin-top: 20px;
+    }
+    .days {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px;
+    }
+    .day {
+      width: 60px;
+      height: 60px;
+      margin: 5px;
+      background: #444;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .day:hover {
+      background: gold;
+      color: black;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome Noha 🌙</h1>
+  <h2>Have a nice day – Ramadan Kareem</h2>
+
+  <!-- مشغل الأغنية -->
+  <audio autoplay loop>
+    <source src="ramadan-gana.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- أيام رمضان -->
+  <div class="days">
+    <!-- كرر لكل يوم -->
+    <div class="day" onclick="window.location.href='day1.html'">1</div>
+    <div class="day" onclick="window.location.href='day2.html'">2</div>
+    <div class="day" onclick="window.location.href='day3.html'">3</div>
+    <!-- ... لحد 30 -->
+    <div class="day" onclick="window.location.href='day30.html'">30</div>
+  </div>
+</body>
+</html>
